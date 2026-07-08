@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imasha Dilshani Weerasinha | Portfolio</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">Imasha<span>.dev</span></a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-controls">
+            <i class="fas fa-moon" id="theme-toggle"></i>
+            <div class="menu-icon" id="menu-icon"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Imasha Dilshani Weerasinha</h1>
+            <h3>And I'm a <span class="typing-text"></span></h3>
+            <p>A passionate Frontend & Full Stack Web Developer specializing in building modern, responsive, and data-driven web applications.</p>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:dilshaniimasha14@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="btn-group">
+                <a href="#" class="btn" download>Download CV</a>
+                <a href="#contact" class="btn outline-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <div class="glowing-circle">
+                
+                <img src="profile.jpg" alt="Imasha Dilshani Weerasinha">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about" class="reveal">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-container">
+            <div class="about-img">
+                <img src="profile.jpg" alt="Profile Photo">
+            </div>
+            <div class="about-content">
+                <h3>Let's build something incredible together</h3>
+                <p>I am a driven web developer with a solid foundation in both frontend and backend technologies. Having successfully completed my HNDIT course at Hardy Advanced Technological Institute, I have spent 2 years hands-on coding and mastering modern tech stacks to turn complex ideas into highly clean, functional digital solutions.</p>
+                
+                <div class="about-cards">
+                    <div class="a-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Education</h4>
+                        <p>HNDIT - Hardy ATI</p>
+                    </div>
+                    <div class="a-card">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Experience</h4>
+                        <p>2+ Years Coding</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills" class="reveal">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-row">
+            <!-- Languages & Frontend -->
+            <div class="skills-column">
+                <h3>Languages & Frontend</h3>
+                <div class="skills-box">
+                    <div class="skills-content">
+                        <div class="progress"><h3>HTML5 / CSS3 <span class="counter" data-target="95">0</span>%</h3><div class="bar"><span style="width: 95%;"></span></div></div>
+                        <div class="progress"><h3>JavaScript <span class="counter" data-target="85">0</span>%</h3><div class="bar"><span style="width: 85%;"></span></div></div>
+                        <div class="progress"><h3>Flutter / Dart <span class="counter" data-target="75">0</span>%</h3><div class="bar"><span style="width: 75%;"></span></div></div>
+                        <div class="progress"><h3>English Language <span class="counter" data-target="80">0</span>%</h3><div class="bar"><span style="width: 80%;"></span></div></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Backend & Databases -->
+            <div class="skills-column">
+                <h3>Backend & Databases</h3>
+                <div class="skills-box">
+                    <div class="skills-content">
+                        <div class="progress"><h3>PHP <span class="counter" data-target="80">0</span>%</h3><div class="bar"><span style="width: 80%;"></span></div></div>
+                        <div class="progress"><h3>MySQL Database <span class="counter" data-target="85">0</span>%</h3><div class="bar"><span style="width: 85%;"></span></div></div>
+                        <div class="progress"><h3>Git & GitHub <span class="counter" data-target="88">0</span>%</h3><div class="bar"><span style="width: 88%;"></span></div></div>
+                        <div class="progress"><h3>VS Code / Figma <span class="counter" data-target="90">0</span>%</h3><div class="bar"><span style="width: 90%;"></span></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects" class="reveal">
+        <h2 class="heading">Recent <span>Projects</span></h2>
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="https://via.placeholder.com/350x200" alt="Medicine Remember App">
+                <div class="project-layer">
+                    <h4>Medicine Remember App</h4>
+                    <p>A smart mobile application to track and remind healthcare pill schedules efficiently.</p>
+                    <div class="tech-tags"><span>Flutter</span><span>Dart</span></div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="https://via.placeholder.com/350x200" alt="Salon Website">
+                <div class="project-layer">
+                    <h4>Ceylon Salon Website</h4>
+                    <p>An elegant, responsive web platform featuring direct appointment and service catalog previews.</p>
+                    <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="https://via.placeholder.com/350x200" alt="Time Tracking Website">
+                <div class="project-layer">
+                    <h4>Time Tracking Website</h4>
+                    <p>A precision digital web portal built to log tasks and optimize productivity execution cycles.</p>
+                    <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services" class="reveal">
+        <h2 class="heading">Our <span>Services</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class="fas fa-code"></i>
+                <h3>Frontend Development</h3>
+                <p>Converting design mockups into flawless, fast-loading interactive user interface representations.</p>
+            </div>
+            <div class="services-box">
+                <i class="fas fa-database"></i>
+                <h3>Full Stack & Database</h3>
+                <p>Architecting structured backend engines connected cleanly to high-performance relational MySQL environments.</p>
+            </div>
+            <div class="services-box">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>App Development</h3>
+                <p>Building intuitive cross-platform hybrid mobile architectures powered natively by modern Flutter logic frameworks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume" id="resume" class="reveal">
+        <h2 class="heading">My <span>Resume</span></h2>
+        <div class="resume-row">
+            <div class="resume-column">
+                <h3 class="title">Education</h3>
+                <div class="resume-contents">
+                    <div class="resume-box">
+                        <div class="date"><i class="fas fa-calendar-alt"></i> Completed</div>
+                        <h4>Higher National Diploma in IT (HNDIT)</h4>
+                        <p>Hardy Advanced Technological Institute (Hardy ATI)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="resume-column">
+                <h3 class="title">Experience</h3>
+                <div class="resume-contents">
+                    <div class="resume-box">
+                        <div class="date"><i class="fas fa-calendar-alt"></i> 2+ Years</div>
+                        <h4>Full Stack & App Engineering</h4>
+                        <p>Developed dynamic time applications, responsive local commerce solutions, and custom mobile utilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" class="reveal">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Let's Discuss Your Project</h3>
+                <p>Have an exciting opportunity or project in mind? Reach out directly via phone or email channels.</p>
+                <div class="info-item"><i class="fas fa-envelope"></i><span>dilshaniimasha14@gmail.com</span></div>
+                <div class="info-item"><i class="fas fa-phone"></i><span>078 721 4328</span></div>
+                <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>Sri Lanka</span></div>
+            </div>
+            <form id="contactForm" novalidate>
+                <div class="input-box">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <span class="error-msg">Name is required</span>
+                </div>
+                <div class="input-box">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                    <span class="error-msg">Provide a valid email address</span>
+                </div>
+                <div class="input-box">
+                    <input type="text" id="subject" placeholder="Subject" required>
+                    <span class="error-msg">Subject is required</span>
+                </div>
+                <div class="input-box">
+                    <textarea id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                    <span class="error-msg">Message cannot be empty</span>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Imasha Dilshani Weerasinha | All Rights Reserved.</p>
+            <p class="signature">Made with ❤️ by Imasha Dilshani Weerasinha</p>
+        </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
